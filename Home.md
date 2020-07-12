@@ -1,7 +1,7 @@
 
 CraftTweaker
 =====
-
+```
 var entry = mods.elementalresearch.Util.createEntry(String entry_name);
 
 entry.fireCost = <int>
@@ -34,11 +34,12 @@ addRequiredStages(String type, String[] stages);
 addRequiredStagesWithModifier(String type, double modifier, String[] stages);
 
 entry.build(); //registers the entry, call this last
-
+```
 -------------------------------------------------------------------------
 
 Example:
 ===
+```
 import mods.elementalresearch.Util;
 
 var earlySupplies = Util.createEntry("Early Supplies");
@@ -76,3 +77,4 @@ entry4.addRequiredStagesWithModifier("AND",2.5,["first","second"]);
 entry4.addGivenStage("four");
 entry4.addOutputs([<minecraft:wool>,<minecraft:dye:15>]);
 entry4.build();
+```
